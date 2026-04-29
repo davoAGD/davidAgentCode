@@ -1,0 +1,19 @@
+1. Loading LiveCodeBench...
+2. Loading model Qwen/Qwen2.5-Coder-7B-Instruct on the GPU...
+3. Starting Zero-Shot Generation and Evaluation...
+
+---Evaluating Problem 1: 1873_A ---
+Result: Test 1 Failed: Expected 'YES
+YES
+YES
+NO
+NO
+YES', 
+ got 'YES
+YES
+YES
+NO
+YES
+NO' ❌
+
+---Evaluating Problem 2: 1873_B ---

@@ -1,0 +1,73 @@
+📥 1. Loading LiveCodeBench...
+🚀 2. Loading model Qwen/Qwen2.5-Coder-7B-Instruct on the GPU...
+🧠 3. Starting Zero-Shot Generation and Evaluation...
+
+--- 📝 Evaluating Problem 1: 1873_A ---
+Result: Test 1 Failed: Expected 'YES
+YES
+YES
+NO
+NO
+YES', 
+ got 'YES
+YES
+YES
+NO
+YES
+NO' ❌
+
+--- 📝 Evaluating Problem 2: 1873_B ---
+Result: Test 1 Failed: Expected '16
+2
+432
+430467210', 
+ got '16
+2
+432
+0' ❌
+
+--- 📝 Evaluating Problem 3: 1873_D ---
+Result: Passed all tests ✅
+
+--- 📝 Evaluating Problem 4: 1883_B ---
+Result: Passed all tests ✅
+
+--- 📝 Evaluating Problem 5: 1883_C ---
+Result: Test 1 Failed: Expected '2
+2
+1
+0
+2
+0
+1
+2
+0
+1
+1
+4
+0
+4
+3', 
+ got '2
+3
+5
+4
+7
+3
+3
+3
+3
+3
+4
+2
+0
+4
+2' ❌
+
+==================================================
+📊 BENCHMARK RESULTS
+Total Evaluated: 5
+Passed (Pass@1): 2
+Accuracy: 40.00%
+==================================================
+💾 Detailed results saved to 'benchmark_results.json'
